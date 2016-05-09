@@ -1,4 +1,3 @@
 Welcome to the uLua2 wiki!
 
-I've chosen uLua at the spring of 2014.
-2014年初，我选择了 uLua 作为我们手游项目的代码热更新方案基础。《[PPT: Lua on Unity](http://yqall02.baidupcs.com/file/694400e17fa53fce2a5cc914de7c0db3?bkt=p3-1400694400e17fa53fce2a5cc914de7c0db3100c522f000000135df1&fid=2785302691-250528-440737273929991&time=1462780015&sign=FDTAXGERLBH-DCb740ccc5511e5e8fedcff06b081203-e3%2FdWXK5m7n9Ua%2Bi5t%2Fst3maujA%3D&to=qyac&fm=Yan,B,T,t&sta_dx=1&sta_cs=0&sta_ft=pptx&sta_ct=0&fm2=Yangquan,B,T,t&newver=1&newfm=1&secfm=1&flow_ver=3&pkey=1400694400e17fa53fce2a5cc914de7c0db3100c522f000000135df1&sl=77856846&expires=8h&rt=pr&r=909984854&mlogid=3007125404605192098&vuk=2785302691&vbdid=3122179965&fin=Lua%20on%20Unity%20by%20WUTiAM%202015.pptx&fn=Lua%20on%20Unity%20by%20WUTiAM%202015.pptx&slt=pm&uta=0&rtype=1&iv=0&isw=0&dp-logid=3007125404605192098&dp-callid=0.1.1)》这篇 PPT 是我在上一个项目上线后在公司内部做的技术分享。
+2014年初，我选择了 uLua 作为我们手游项目的代码热更新方案基础。《[Lua on Unity](http://pan.baidu.com/s/1bo8MYQF)》这篇 PPT 是我在上一个项目上线后在公司内部做的技术分享。
