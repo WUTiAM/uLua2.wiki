@@ -1,3 +1,4 @@
+<img align="right" src="https://raw.githubusercontent.com/WUTiAM/uLua2/master/ulua2logo.jpg" width="300" />
 # 0.初心
 
 2014年初，我选择了 uLua 作为我们手游项目的代码热更新方案基础。…… 
