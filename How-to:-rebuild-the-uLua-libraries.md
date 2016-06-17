@@ -11,8 +11,8 @@ Plugins/x86_64/ulua.dll, based on LuaJIT-2.0.4
 * Editor on Mac OSX  
 Plugins/ulua.bundle， based on lua-5.1.5
 
-如果你需要修改底层 Lua 库，比如升级 Lua 到 5.3 或者集成其他代码文件，则需要按照以下步骤操作并重新编译各平台的库文件：  
-You need to do the following steps to rebuild libraries for all the platforms if you want to modify the library, for example upgrade Lua to 5.3 or integrate other .c files:
+如果你需要修改底层 Lua 库，比如升级 Lua/LuaJIT 版本或者集成其他代码文件，则需要按照以下步骤操作并重新编译各平台的库文件：  
+You need to do the following steps to rebuild libraries for all the platforms if you want to modify the library, for example upgrade Lua/LuaJIT version or integrate other .c files:
 * 进入 Tools/uLua/Source 目录  
 Change directory to Tools/uLua/Source
 * 修改对应的 build-xxx.sh  
